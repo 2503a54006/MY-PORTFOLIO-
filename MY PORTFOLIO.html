@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My page</title>
+<style>
+/* 🎨 Style your page here. */
+
+body {
+  font-family: system-ui, sans-serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #eef2fb;
+}
+
+.card {
+  background: white;
+  padding: 2.5rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(30, 60, 120, 0.15);
+  text-align: center;
+}
+
+h1 {
+  color: #2b49c8;
+  margin-top: 0;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  background: #2b49c8;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d3496;
+}
+</style>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Resume</title>
+  </head>
+<body>
+  <!-- The entire resume is placed inside this div -->
+  <div class="resume-box">
+
+        <header>
+            <h1>Anukruthi Reddy </h1>
+            <p>Computer Science Student</p>
+
+            <div class="contact-details">
+                <a href="mailto:anumasuanukruthireddy@gmail.com">
+                    Email
+                </a>
+
+                <a href="tel:+8919845036">
+                    Phone
+                </a>
+
+                <a href=“#”
+                   target="_blank">
+                    LinkedIn
+                </a>
+            </div>
+        </header>
+
+        <main>
+
+            <section>
+                <h2>About Me</h2>
+
+                <p>
+                    I am a computer science student interested in web
+                    development, programming and learning new technologies.
+                </p>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+
+                <article>
+                    <h3>B.Tech in Computer Science</h3>
+                    <p>SR University, Warangal</p>
+                    <p>2025 – 2029</p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Skills</h2>
+
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS</li>
+                    <li>C Programming</li>
+                    <li>Python</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Projects</h2>
+
+                <article>
+                    <h3>Personal Resume Website</h3>
+
+                    <p>
+                        Created a basic resume webpage using HTML5 semantic
+                        elements and CSS properties.
+                    </p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Hobbies</h2>
+
+                <ul>
+                    <li>Coding</li>
+                    <li>Reading</li>
+                    <li>Playing cricket</li>
+                </ul>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Anukruthi Reddy</p>
+        </footer>
+
+    </div>
+  </body>
+</html>
+
+<script>
+// ⚡ Make your page interactive here.
+
+let clicks = 0;
+
+const button = document.getElementById("magic-btn");
+const counter = document.getElementById("counter");
+
+button.addEventListener("click", () => {
+  clicks = clicks + 1;
+  counter.textContent = "You clicked " + clicks + " times.";
+  console.log("Button clicked!", clicks);
+});
+
+</script>
+</body>
+</html>
